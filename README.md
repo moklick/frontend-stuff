@@ -50,6 +50,7 @@ A continuously expanded list of frameworks, libraries and tools I used/want to u
 - [caramel](http://caramel.kurisubrooks.com/) - A simple, beautiful, responsive, modern CSS framework
 - [corpus](https://github.com/jamiewilson/corpus) - A collection of CSS things
 - [HTML Starterkit](http://zitrusfrisch.com/html-starterkit/) - HTML5 template to kick off your responsive websites
+- [Kuma UI](https://www.kuma-ui.com/?trk=article-ssr-frontend-pulse_little-text-block) - CSS-in-JS component library
 - [kube](http://imperavi.com/kube/) - Minimalistic Web framework
 - [Material Design Lite](http://www.getmdl.io/) - Material Design Lite Components in HTML/CSS/JS
 - [materialize](http://materializecss.com/) - A modern responsive front-end framework based on Material Design
