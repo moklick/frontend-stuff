@@ -402,6 +402,7 @@ A continuously expanded list of frameworks, libraries and tools I used/want to u
 - [polychrome](https://github.com/cdonohue/polychrome) - Color manipulation helper
 - [uiGradients](http://uigradients.com/) - A handpicked collection of beautiful colour gradients for design and code
 - [vibrant.js](https://github.com/jariz/vibrant.js/) - Extract prominent colors from an image
+- [Sez](https://sez.c-sharptutorial.com/) - Website color palette generator and preview tool
 
 **[ back to top](#table-of-contents)**
 
