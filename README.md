@@ -163,6 +163,7 @@ A continuously expanded list of frameworks, libraries and tools I used/want to u
 - [DataTables](http://www.datatables.net/) - jQuery plugin which adds sorting, paging and filtering abilities to plain HTML tables with minimal effort
 - [dynatables](http://www.dynatable.com/) - Semantic and interactive table plugin using jQuery, HTML5, and JSON
 - [handson table](http://handsontable.com/) - Minimalist Excel-like data grid editor
+- [Jspreadsheet](https://jspreadsheet.com) - Excel-like spreadsheet component with formulas, for JavaScript, React, Vue and Angular
 - [ListJS](https://listjs.com/) - Adds search, sort, filters and flexibility to plain HTML lists, tables, or anything
 - [sortable](http://github.hubspot.com/sortable/docs/welcome/) - Makes tables sortable
 - [tablesaw](https://github.com/filamentgroup/tablesaw) - A group of plugins for responsive tables
